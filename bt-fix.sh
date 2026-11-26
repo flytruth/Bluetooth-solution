@@ -1,5 +1,6 @@
 #!/usr/bin/env bash
-# Bluetooth Doctor: Automated fix for common Linux Bluetooth issues
+# Automated fix for common Linux Bluetooth issues by flytruth
+
 # Requires root privileges for service and module operations.
 
 set -euo pipefail
